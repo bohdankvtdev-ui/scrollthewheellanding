@@ -28,15 +28,24 @@ export const metadata: Metadata = {
     "Scroll The Wheel game",
     "roguelike",
     "wheel game",
+    "spin wheel",
     "mobile game",
     "perks",
+    "casino game",
+    "money game",
+    "strategy game",
+    "arcade",
+    "bankruptcy game",
+    "boss wheel",
   ],
   openGraph: {
     siteName: SITE.name,
     title: SITE.name,
     description: SITE.tagline,
     type: "website",
+    url: SITE.websiteUrl,
   },
+  metadataBase: new URL(SITE.websiteUrl),
 };
 
 export default function RootLayout({

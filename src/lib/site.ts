@@ -6,9 +6,10 @@ export const SITE = {
   tagline: "Swipe. Spin. Survive the bank.",
   description:
     "A roguelike money run built around nine wheels per cycle — spin wedges, buy perks, dodge bankruptcy, and push through endless cycles.",
-  domain: "scrollthewheel.com",
-  supportEmail: "support@scrollthewheel.com",
-  privacyEmail: "privacy@scrollthewheel.com",
+  domain: "scrollthewheel.bohdanium.com",
+  websiteUrl: "https://scrollthewheel.bohdanium.com",
+  supportEmail: "bohdankvtdev@gmail.com",
+  privacyEmail: "bohdankvtdev@gmail.com",
   legalEntity: "Scroll The Wheel",
   lastUpdated: "May 19, 2026",
   app: {
